@@ -1,0 +1,14 @@
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\bin\Debug\net10.0\PracticaLinq.exe
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\bin\Debug\net10.0\PracticaLinq.deps.json
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\bin\Debug\net10.0\PracticaLinq.runtimeconfig.json
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\bin\Debug\net10.0\PracticaLinq.dll
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\bin\Debug\net10.0\PracticaLinq.pdb
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.AssemblyInfoInputs.cache
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.AssemblyInfo.cs
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.dll
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\refint\PracticaLinq.dll
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.pdb
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\PracticaLinq.genruntimeconfig.cache
+C:\Users\maria\Desktop\Practica mia Programacion\Linq\PracticaLinq\obj\Debug\net10.0\ref\PracticaLinq.dll

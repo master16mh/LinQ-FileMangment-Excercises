@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|c:\\users\\maria\\desktop\\practica mia programacion\\linq\\practicalinq\\manejodireprac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|solutionrelative:manejodireprac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|c:\\users\\maria\\desktop\\practica mia programacion\\linq\\practicalinq\\linq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|solutionrelative:linq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|c:\\users\\maria\\desktop\\practica mia programacion\\linq\\practicalinq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC12BAD8-0614-6332-E9A6-194FDA800AC5}|PracticaLinq.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinQ.cs",
+              "DocumentMoniker": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\LinQ.cs",
+              "RelativeDocumentMoniker": "LinQ.cs",
+              "ToolTip": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\LinQ.cs",
+              "RelativeToolTip": "LinQ.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAADwv0cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:26:43.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManejoDirePrac.cs",
+              "DocumentMoniker": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\ManejoDirePrac.cs",
+              "RelativeDocumentMoniker": "ManejoDirePrac.cs",
+              "ToolTip": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\ManejoDirePrac.cs",
+              "RelativeToolTip": "ManejoDirePrac.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T06:12:23.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\maria\\Desktop\\Practica mia Programacion\\Linq\\PracticaLinq\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:23:57.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
